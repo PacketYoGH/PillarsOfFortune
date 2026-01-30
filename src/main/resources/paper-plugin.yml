@@ -1,0 +1,9 @@
+name: PillarsOfFortune
+version: '1.0'
+main: org.me.pillarsOfFortune.PillarsOfFortune
+api-version: '1.21'
+
+commands:
+  POF:
+    description: Commands For Pillars Of Fortune
+    usage: /POF <start|stop|setup>
